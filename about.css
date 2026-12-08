@@ -32,8 +32,8 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    min-height: 60px;
-    padding: 0 max(24px, calc((100% - 1160px) / 2));
+    height: 50px;
+    padding: 0 15px;
     border-bottom: 1px solid rgba(255, 255, 255, .14);
     background: rgba(5, 22, 41, .94);
     box-shadow: 0 6px 28px rgba(2, 137, 255, .16);
@@ -61,10 +61,17 @@ header {
     height: 28px;
 }
 
+nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
 nav ul {
     display: flex;
     align-items: center;
-    gap: clamp(16px, 3vw, 34px);
+    justify-content: center;
+    gap: clamp(16px, 3vw, 32px);
     list-style: none;
 }
 
@@ -323,18 +330,23 @@ nav a[aria-current="page"] {
     header {
         flex-wrap: wrap;
         justify-content: space-between;
+        height: auto;
+        min-height: 50px;
         gap: 8px;
-        padding: 10px 20px;
+        padding: 10px 15px;
     }
 
     nav {
+        position: static;
         width: 100%;
+        transform: none;
+        margin-top: 4px;
         overflow-x: auto;
     }
 
     nav ul {
         justify-content: flex-start;
-        gap: 22px;
+        gap: 18px;
         min-width: max-content;
     }
 
