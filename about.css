@@ -1,0 +1,184 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body{
+    background-image: url(src/about.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+header{
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0px 15px;
+    border-bottom: #ffffff43 .1mm solid;
+    background-color: #051629;
+    box-shadow: 0px 0px 40px #0289ff;
+}
+
+.title{
+    display: flex;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.title h2 span,
+span{
+    color: #34d1fb;
+    text-shadow: 0px 0px 25px #0289ff;
+}
+
+.title svg{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+nav{
+    position: absolute;
+    left: 50%;
+    width: 40%;
+    transform: translateX(-50%);
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    list-style: none;
+}
+
+nav ul li a{
+    display: inline-block;
+    padding: 6px 2px;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: .3px;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: color .2s ease, text-shadow .2s ease;
+}
+
+nav ul li a:hover,
+nav ul li a[aria-current="page"]{
+    color: #79c3ff;
+    text-shadow: 0px 0px 12px #0289ff;
+}
+
+main{
+    width: 35%;
+    margin-top: 3%;
+    margin-left: 8%;
+    color: #ffffff;
+}
+
+article h1{
+    margin-bottom: 10px;
+    font-size: 70px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    white-space: pre;
+}
+
+article div{
+    margin: 5px;
+    text-shadow: 0px 0px 25px #0289ff;
+}
+
+#real{
+    margin-bottom: 15px;
+    letter-spacing: 4px;
+}
+
+#Explore{
+    line-height: 30px;
+}
+
+#OUR-PRINCIPLES,
+#OUR-MISSION{
+    margin: 15px 0px;
+    color: #34d1fb;
+    text-align: center;
+}
+
+.carde{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+    margin: 0px 4%;
+    color: #ffffff;
+}
+
+.carde div{
+    display: flex;
+    border: #0289ff solid .5px;
+    border-radius: 8px;
+}
+
+.icon{
+    width: 100px;
+    height: auto;
+    stroke: #34d1fb;
+    stroke-width: 1px;
+}
+
+.carde div section h3{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#tel{
+    width: 40%;
+    margin-left: 30%;
+    color: #ffffff;
+    font-size: small;
+    text-align: center;
+}
+
+@media (max-width: 760px){
+    header{
+        height: auto;
+        min-height: 50px;
+        padding: 10px 15px;
+        flex-wrap: wrap;
+    }
+
+    nav{
+        position: static;
+        width: 100%;
+        margin-top: 5px;
+        transform: none;
+    }
+
+    nav ul{
+        gap: 18px;
+    }
+
+    main{
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    article h1{
+        font-size: 44px;
+    }
+
+    .carde{
+        grid-template-columns: 1fr;
+    }
+
+    #tel{
+        width: 90%;
+        margin: 0px 5% 20px;
+    }
+}

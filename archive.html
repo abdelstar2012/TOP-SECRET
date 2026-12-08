@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archive | Case Files</title>
+    <link rel="stylesheet" href="archive.css">
+</head>
+<body>
+     <header>
+        <div class="title">
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+                <path d="M12 10v6" />
+                <path d="m9 13 3-3 3 3" />
+            </svg>
+            <h2>CASE <span>FILES</span></h2>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="archive.html" aria-current="page">archive</a></li>
+                <li><a href="favorites.html">Favorites</a></li>
+                <li><a href="about.html">about</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <div class="header">
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                >
+                <path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2" />
+            </svg>
+        
+        <div class="text">
+            <h1>THE ARCHIVE</h1>
+            <p>Browse our collection of mysterious cases.</p>
+        </div>
+    </div>
+    <div id="box-search">
+        <input id="archive-search" type="search" placeholder="Search for a case...">
+        <button class="button-search" type="button" aria-label="Search cases">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m21 21-4.34-4.34" />
+                <circle cx="11" cy="11" r="8" />
+            </svg>
+        </button>
+    </div>
+<div class="list">
+    <ul>
+        <li><a href="#all" class="active" data-filter="all">All</a></li>
+        <li><a href="#unsolved" data-filter="unsolved">Unsolved</a></li>
+        <li><a href="#solved" data-filter="solved">Solved</a></li>
+        <li><a href="#cyber" data-filter="cyber">Cyber</a></li>
+        <li><a href="#modern" data-filter="modern">Modern</a></li>
+    </ul>
+</div>
+
+
+
+
+
+    <div class="carde">
+        <fieldset class="issue-2" data-status="solved" data-era="older" data-category="cyber">
+            <img src="src/matthew-weigman-case.png" alt="Original telephone and cybercrime illustration for the Matthew Weigman case">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>THE MATTHEW WEIGMAN CASE</dt>
+                <dd>Documented federal case involving false emergency reports, telecom fraud, unauthorized access and witness retaliation.</dd>
+            </dl>
+            <button><a href="case all/case-matthew.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-1" data-status="unsolved" data-era="older">
+            <img src="src/MYSTERY.jpg" alt="The Beni Mazar Mystery case illustration">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>THE BENI MAZAR MYSTERY</dt>
+                <dd>Ten victims in three homes. The Beni Mazar killings remain unsolved after years of investigation and trial.</dd>
+            </dl>
+            <button><a href="case all/case.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-3" data-status="solved" data-era="modern" data-category="cyber">
+            <img src="src/SolarWinds Supply Chain Case File.png" alt="SolarWinds Supply Chain Case File illustration">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>THE SOLARWINDS SUPPLY CHAIN ATTACK</dt>
+                <dd>A trojanized Orion update reached up to 18,000 customers. The U.S. later attributed the espionage campaign to Russia's SVR.</dd>
+            </dl>
+            <button><a href="case all/case-solarwinds.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-4" data-status="solved" data-era="modern">
+            <img src="src/The Shubra El-Kheima Child Case.png" alt="Illustration for the Shubra El-Kheima child case">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>THE SHUBRA EL-KHEIMA CHILD CASE</dt>
+                <dd>A 15-year-old boy killed in a crime arranged over the "Dark Web." One defendant was sentenced to death, the other to 15 years.</dd>
+            </dl>
+            <button><a href="case all/case-shubra.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-5" data-status="solved" data-era="older">
+            <img src="src/A Trace That Never Disappeared (In Hiroshima).png" alt="Hatsukaichi case file illustration, Hiroshima">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>A TRACE THAT NEVER DISAPPEARED</dt>
+                <dd>A 17-year-old was killed in Hiroshima in 2004. Fingerprints and DNA kept from the scene caught her killer 13.5 years later.</dd>
+            </dl>
+            <button><a href="case all/case-hiroshima.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-6" data-status="unsolved" data-era="older">
+            <img src="src/The Black Dahlia.png" alt="The Black Dahlia case file illustration, Los Angeles 1947">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>THE BLACK DAHLIA</dt>
+                <dd>Elizabeth Short, 22, was found murdered in Los Angeles in 1947. More than 150 men were investigated, but no one was ever charged.</dd>
+            </dl>
+            <button><a href="case all/case-dahlia.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-7" data-status="solved" data-era="modern" data-category="cyber">
+            <img src="src/The Secret of the Silk Road.png" alt="The Secret of the Silk Road case illustration">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>THE SECRET OF THE SILK ROAD</dt>
+                <dd>James Zhong stole about 50,000 bitcoin from Silk Road in 2012. Agents found them in 2021, worth $3.36 billion.</dd>
+            </dl>
+            <button><a href="case all/case-silkroad.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-8" data-status="unsolved" data-era="modern" data-category="cyber">
+            <img src="src/THE SHADOW BROKERS.png" alt="The Shadow Brokers case illustration">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>THE SHADOW BROKERS</dt>
+                <dd>An unknown group leaked NSA-linked hacking tools in 2016–2017. They powered WannaCry and NotPetya, and the leakers were never found.</dd>
+            </dl>
+            <button><a href="case all/case-shadowbrokers.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-9" data-status="solved" data-era="modern" data-category="cyber">
+            <img src="src/Operation Lazarus.png" alt="Operation Lazarus case illustration">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>OPERATION LAZARUS</dt>
+                <dd>Hackers used SWIFT to try to steal $951 million from Bangladesh's central bank in 2016. $81 million vanished, and the U.S. blamed North Korea.</dd>
+            </dl>
+            <button><a href="case all/case-lazarus.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-10" data-status="solved" data-era="modern" data-category="cyber">
+            <img src="src/America's Pipeline Crisis.png" alt="America's Pipeline Crisis case illustration">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>AMERICA'S PIPELINE CRISIS</dt>
+                <dd>Ransomware shut down the largest U.S. fuel pipeline in 2021. Colonial paid $4.4 million in bitcoin, and the FBI seized most of it back.</dd>
+            </dl>
+            <button><a href="case all/case-pipeline.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-11" data-status="unsolved" data-era="older">
+            <img src="src/Zodiac Murders.png" alt="Zodiac Murders case illustration">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>THE ZODIAC MURDERS</dt>
+                <dd>A killer who called himself Zodiac taunted California with letters and ciphers in 1968–1969. One code was cracked in 2020, but he was never caught.</dd>
+            </dl>
+            <button><a href="case all/case-zodiac.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-12" data-status="unsolved" data-era="older">
+            <img src="src/The Gardner Museum Heist.png" alt="The Gardner Museum Heist case illustration">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>THE GARDNER MUSEUM HEIST</dt>
+                <dd>Two fake police officers stole 13 works worth about $500 million from a Boston museum in 1990. Not one has ever been found.</dd>
+            </dl>
+            <button><a href="case all/case-gardner.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-13" data-status="solved" data-era="older">
+            <img src="src/The Golden State Killer Case.png" alt="The Golden State Killer case illustration">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>THE GOLDEN STATE KILLER</dt>
+                <dd>A serial killer who terrorized California in 1974–1986 was caught in 2018 through DNA and a family tree built from a public database.</dd>
+            </dl>
+            <button><a href="case all/case-goldenstate.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-14" data-status="solved" data-era="older">
+            <img src="src/The Assassination of Rafik Hariri.png" alt="The Assassination of Rafik Hariri case illustration">
+            <p class="type">Solved</p>
+            <dl>
+                <dt>THE ASSASSINATION OF RAFIK HARIRI</dt>
+                <dd>A truck bomb killed Lebanon's former prime minister in 2005. An international court convicted three men in absentia, using phone records.</dd>
+            </dl>
+            <button><a href="case all/case-hariri.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-15" data-status="unsolved" data-era="modern">
+            <img src="src/The Wirecard Scandal.png" alt="The Wirecard Scandal case illustration">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>THE WIRECARD SCANDAL</dt>
+                <dd>A German fintech star collapsed in 2020 when €1.9 billion turned out not to exist. Its COO vanished and is believed to be in Russia.</dd>
+            </dl>
+            <button><a href="case all/case-wirecard.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        <fieldset class="issue-16" data-status="unsolved" data-era="modern">
+            <img src="src/Malaysia Airlines Flight MH370 Disappearance.png" alt="Malaysia Airlines Flight MH370 disappearance illustration">
+            <p class="type">Unsolved</p>
+            <dl>
+                <dt>FLIGHT MH370</dt>
+                <dd>A Boeing 777 with 239 people vanished in 2014 on its way to Beijing. Despite the largest search in aviation history, it has never been found.</dd>
+            </dl>
+            <button><a href="case all/case-mh370.html">View Case <sub>→</sub></a></button>
+        </fieldset>
+        
+        
+    </div>
+    <script>
+        const favoriteStorageKey = 'case-files-favorites';
+        const favorites = JSON.parse(localStorage.getItem(favoriteStorageKey) || '[]');
+        const cards = document.querySelectorAll('.carde fieldset');
+        const search = document.getElementById('archive-search');
+        const filters = document.querySelectorAll('.list a[data-filter]');
+        let activeFilter = 'all';
+
+        function filterCases() {
+            const query = search.value.trim().toLowerCase();
+            cards.forEach(card => {
+                const matchesSearch = card.textContent.toLowerCase().includes(query);
+                const matchesFilter = activeFilter === 'all'
+                    || card.dataset.status === activeFilter
+                    || card.dataset.era === activeFilter
+                    || card.dataset.category === activeFilter;
+                card.hidden = !matchesSearch || !matchesFilter;
+            });
+        }
+
+        search.addEventListener('input', filterCases);
+
+        filters.forEach(filter => {
+            filter.addEventListener('click', event => {
+                event.preventDefault();
+                activeFilter = filter.dataset.filter;
+                filters.forEach(item => item.classList.toggle('active', item === filter));
+                filterCases();
+            });
+        });
+
+        cards.forEach((card, index) => {
+            const id = `case-${index + 1}`;
+            const button = document.createElement('button');
+            button.className = 'favorite-button';
+            button.innerHTML = '★';
+            const isFavorite = favorites.some(item => item.id === id);
+            button.classList.toggle('active', isFavorite);
+            button.title = isFavorite ? 'Remove from favorites' : 'Add to favorites';
+
+            button.addEventListener('click', () => {
+                const saved = JSON.parse(localStorage.getItem(favoriteStorageKey) || '[]');
+                const savedIndex = saved.findIndex(item => item.id === id);
+
+                if (savedIndex >= 0) {
+                    saved.splice(savedIndex, 1);
+                } else {
+                    saved.push({
+                        id,
+                        title: card.querySelector('dt').textContent.trim(),
+                        description: card.querySelector('dd').textContent.trim(),
+                        image: card.querySelector('img').getAttribute('src'),
+                        type: card.querySelector('.type').textContent.trim(),
+                        link: card.querySelector('a').getAttribute('href')
+                    });
+                }
+
+                localStorage.setItem(favoriteStorageKey, JSON.stringify(saved));
+                const active = savedIndex < 0;
+                button.classList.toggle('active', active);
+                button.title = active ? 'Remove from favorites' : 'Add to favorites';
+            });
+
+            card.appendChild(button);
+        });
+    </script>
+</body>
+</html>

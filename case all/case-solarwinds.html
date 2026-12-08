@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The SolarWinds Supply Chain Attack</title>
+    <link rel="stylesheet" href="case-solarwinds.css">
+</head>
+<body>
+    <header>
+        <div class="title"><h2>CASE <span>FILES</span></h2></div>
+        <nav class="investigation-file">
+            <a href="#overview">Overview</a>
+            <a href="#method">Method</a>
+            <a href="#victims">Victims</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#attribution">Attribution</a>
+            <a href="#aftermath">Aftermath</a>
+            <a href="#sources">Sources</a>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <p class="case-number">CASE #003</p><p class="type">Attributed cyber-espionage case</p><p class="date">2019–2025 • United States &amp; worldwide</p>
+            <h1>THE SOLARWINDS <span>SUPPLY CHAIN ATTACK</span></h1>
+            <p class="main-text">A state-backed intrusion that hid a backdoor inside a trusted software update and opened a path into government agencies and major companies.</p>
+        </article>
+        <div class="numbers">
+            <div><span>18,000</span><p>Customers got the update</p></div><div><span>09</span><p>Federal agencies breached</p></div><div><span>~100</span><p>Companies breached</p></div><div><span>15</span><p>Months undetected</p></div>
+        </div>
+        <div class="box"><div class="details">
+            <section class="case-section" id="overview">
+                <h2>1. Case overview</h2>
+                <p>SolarWinds, a Texas-based IT company, sold network-monitoring software called <b>Orion</b> to more than 300,000 customers, including most U.S. federal agencies and many Fortune 500 companies. Orion needs wide administrative access to watch over a network, which made it an ideal hiding place.</p>
+                <p>In 2019 attackers broke into SolarWinds' own build environment. They did not attack the customers directly. Instead, they slipped a backdoor into Orion while the software was being compiled, so it shipped to customers as an official, digitally signed update. Between March and June 2020, customers who installed the update brought the backdoor into their own networks.</p>
+                <div class="facts">
+                    <p><span>Case name</span><br>The SolarWinds Supply Chain Attack</p><p><span>Date range</span><br>September 2019 – November 2025</p><p><span>Compromised product</span><br>SolarWinds Orion Platform (2019.4 HF5 – 2020.2.1)</p><p><span>Attributed to</span><br>Russia's SVR (APT29 / "Cozy Bear")</p><p><span>Malware names</span><br>SUNSPOT, SUNBURST (Solorigate), TEARDROP, RAINDROP</p><p><span>Classification</span><br>Supply chain compromise • cyber espionage</p>
+                </div>
+            </section>
+            <section class="case-section" id="method">
+                <h2>2. How the attack worked</h2>
+                <p>Forensic work by SolarWinds, CrowdStrike, FireEye (now Mandiant) and Microsoft rebuilt the chain of events step by step.</p>
+                <div class="evidence">
+                    <div><h3>Breaking into the vendor</h3><p>The attackers were inside SolarWinds' systems by September 4, 2019. They ran a harmless test code injection in the autumn to check that their changes would survive the build.</p></div>
+                    <div><h3>SUNSPOT in the build</h3><p>SUNSPOT watched for <code>MsBuild.exe</code>. While Orion was compiling, it swapped in a malicious source file and put the original back afterwards, so developers saw clean code.</p></div>
+                    <div><h3>A signed backdoor</h3><p>The result was SUNBURST, hidden in <code>SolarWinds.Orion.Core.BusinessLayer.dll</code>. SolarWinds signed it and delivered it through its normal update channel.</p></div>
+                    <div><h3>Patience and disguise</h3><p>SUNBURST waited about two weeks before it did anything. It skipped machines running security tools and made its traffic look like Orion's own telemetry.</p></div>
+                    <div><h3>Picking targets</h3><p>Infected machines contacted <code>avsvmcloud[.]com</code>. Out of thousands of victims, the operators chose a small number of high-value networks for a second stage.</p></div>
+                    <div><h3>Going deeper</h3><p>On chosen networks they used TEARDROP and RAINDROP to run Cobalt Strike, then moved into cloud and email systems by abusing identity tokens and Microsoft 365 permissions.</p></div>
+                </div>
+                <aside class="accused"><h3>Why it was so hard to spot</h3><p>The malicious code arrived signed by a trusted vendor, inside software that security teams had already approved and given admin rights. It stayed quiet, blended in with normal traffic, and the attackers removed SUNSPOT from SolarWinds' environment in June 2020 to cover their tracks.</p></aside>
+            </section>
+            <section class="case-section" id="victims">
+                <h2>3. Scope &amp; victims</h2>
+                <p>SolarWinds told the SEC that <b>fewer than 18,000</b> customers had installed an affected Orion version. Most of them were never chosen for follow-up activity. On February 17, 2021, the White House said the attackers had gone further into <b>nine federal agencies</b> and <b>about 100 private-sector companies</b>.</p>
+                <ul>
+                    <li>Publicly confirmed government victims include the Departments of the Treasury, Commerce (NTIA), Homeland Security, State, Energy and Justice.</li>
+                    <li>Confirmed private-sector victims include FireEye, Microsoft (which said its source code was viewed), and several other technology and security firms.</li>
+                    <li>The full list of affected agencies, and what data was taken, has never been fully released.</li>
+                </ul>
+            </section>
+            <section class="case-section" id="timeline">
+                <h2>4. Timeline of events</h2>
+                <div class="timeline">
+                    <div><p class="timeline-date">September 4, 2019</p><h3>Initial access</h3><p>The attackers get into SolarWinds' environment.</p></div>
+                    <div><p class="timeline-date">September 12 – November 2019</p><h3>Test injection</h3><p>Harmless test code goes into an Orion build to prove the method works.</p></div>
+                    <div><p class="timeline-date">February 20, 2020</p><h3>SUNBURST compiled and deployed</h3><p>SUNSPOT starts injecting the real backdoor into Orion builds.</p></div>
+                    <div><p class="timeline-date">March – June 2020</p><h3>Trojanized updates ship</h3><p>Signed, backdoored Orion versions go out to customers through the normal update process.</p></div>
+                    <div><p class="timeline-date">June 2020</p><h3>Tracks covered</h3><p>The attackers remove the malware from SolarWinds' build environment.</p></div>
+                    <div><p class="timeline-date">December 8, 2020</p><h3>FireEye breach disclosed</h3><p>FireEye reveals that a state-backed attacker stole its red-team tools. Its investigation leads back to Orion.</p></div>
+                    <div><p class="timeline-date">December 13, 2020</p><h3>Public disclosure</h3><p>FireEye publishes details of SUNBURST. CISA issues Emergency Directive 21-01, ordering federal agencies to disconnect or power down Orion.</p></div>
+                    <div><p class="timeline-date">December 14, 2020</p><h3>SEC filing</h3><p>SolarWinds reports that fewer than 18,000 customers may have installed the affected versions.</p></div>
+                    <div><p class="timeline-date">December 2020</p><h3>Kill switch</h3><p>Microsoft, FireEye and GoDaddy take over the <code>avsvmcloud[.]com</code> domain, which shuts down SUNBURST on many networks.</p></div>
+                    <div><p class="timeline-date">January 5, 2021</p><h3>First U.S. assessment</h3><p>The FBI, CISA, ODNI and NSA say the actor is "likely Russian in origin."</p></div>
+                    <div><p class="timeline-date">April 15, 2021</p><h3>Formal attribution</h3><p>The White House names Russia's SVR with high confidence, imposes sanctions and expels ten Russian diplomats.</p></div>
+                    <div><p class="timeline-date">October 30, 2023</p><h3>SEC lawsuit</h3><p>The SEC charges SolarWinds and its CISO, Timothy G. Brown, with misleading investors about cybersecurity.</p></div>
+                    <div><p class="timeline-date">July 18, 2024</p><h3>Case narrowed</h3><p>Judge Paul Engelmayer throws out most of the SEC's claims.</p></div>
+                    <div><p class="timeline-date">November 20, 2025</p><h3>SEC case dismissed</h3><p>The SEC drops the remaining case against SolarWinds and Brown with prejudice.</p></div>
+                </div>
+            </section>
+            <section class="case-section" id="attribution">
+                <h2>5. Investigation &amp; attribution</h2>
+                <div class="verdict">
+                    <div><h3>Who did it</h3><p><span>Russian Foreign Intelligence Service (SVR)</span><br>Tracked as APT29, Cozy Bear and The Dukes. Microsoft calls the group NOBELIUM (now Midnight Blizzard). Russia denies involvement.</p></div>
+                    <div><h3>U.S. response</h3><p><span>Executive Order 14024 &amp; sanctions</span><br>Sanctions on six Russian technology companies that support the SVR, new limits on Russian sovereign debt, and the expulsion of ten diplomats.</p></div>
+                </div>
+                <p><b>Final status: Attributed, no prosecutions.</b> The U.S. government identified the actor as a foreign intelligence service, so no individual has been charged. The related SEC case against SolarWinds was dismissed in November 2025.</p>
+            </section>
+            <section class="case-section" id="aftermath">
+                <h2>6. Aftermath &amp; why it matters</h2>
+                <p>SolarWinds showed that a single trusted vendor can become a way into thousands of organizations at once. Microsoft President Brad Smith called it "the largest and most sophisticated attack the world has ever seen."</p>
+                <ul>
+                    <li><b>Executive Order 14028</b> (May 2021) set new software supply chain security rules for federal suppliers, including software bills of materials (SBOMs).</li>
+                    <li>SolarWinds rebuilt its development pipeline as a "Secure by Design" process with parallel builds that are checked against each other.</li>
+                    <li>The SEC case raised a debate over whether security leaders can be held personally liable for a company's security statements.</li>
+                    <li>The lesson for defenders: a digital signature shows where code came from, not that it is safe. Build systems need the same protection as production systems.</li>
+                </ul>
+            </section>
+            <section class="case-section" id="sources">
+                <h2>7. Sources &amp; references</h2>
+                <div class="sources">
+                    <p><span>CISA</span><br>Emergency Directive 21-01 — December 13, 2020</p>
+                    <p><span>The White House</span><br>Fact sheet: Imposing costs for harmful foreign activities by the Russian government — April 15, 2021</p>
+                    <p><span>CrowdStrike</span><br>SUNSPOT: An implant in the build process — January 11, 2021</p>
+                    <p><span>U.S. Securities and Exchange Commission</span><br>SEC v. SolarWinds Corp. and Timothy G. Brown — dismissal, November 2025</p>
+                    <p><span>TechTarget</span><br>SolarWinds confirms supply chain attack began in 2019</p>
+                    <p><span>Dark Reading</span><br>White House says 100 private-sector orgs hit in SolarWinds campaign — February 2021</p>
+                </div>
+            </section>
+        </div></div>
+    </main>
+    <a class="back" href="/archive.html">← Back to archive</a>
+</body>
+</html>

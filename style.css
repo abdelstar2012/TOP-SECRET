@@ -1,0 +1,150 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body{
+    background-image: url(src/Home.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center 50px;
+}
+
+header{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0px 15px;
+    border-bottom: #ffffff43 .1mm solid;
+    background-color: #051629;
+    box-shadow: 0px 0px 40px #0289ff;
+}
+
+.title{
+    display: flex;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.title h2 span,
+main article h1 span{
+    color: #33a0ffb6;
+    text-shadow: 0px 0px 25px #0289ff;
+}
+
+.title svg{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+nav{
+    position: absolute;
+    left: 50%;
+    width: 40%;
+    transform: translateX(-50%);
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    list-style: none;
+}
+
+nav ul li a{
+    display: inline-block;
+    padding: 6px 2px;
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: .3px;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: color .2s ease, text-shadow .2s ease;
+}
+
+nav ul li a:hover,
+nav ul li a[aria-current="page"]{
+    color: #79c3ff;
+    text-shadow: 0 0 12px #0289ff;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    color: #ffffff;
+    text-align: center;
+}
+
+main article h1{
+    margin-bottom: 10px;
+    font-size: 70px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+main article p span{
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+main article .welcome{
+    margin-top: 50px;
+    font-size: 30px;
+}
+
+main article .welcome p{
+    width: 70%;
+    margin: 10px 0px 10px 15%;
+    font-size: 16px;
+}
+
+main article button{
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: 2px solid #0289ff;
+    border-radius: 30px;
+    color: #ffffff;
+    background-color: rgba(0, 136, 255, 0.1);
+    box-shadow: 0 0 15px rgba(2, 137, 255, 0.4);
+    font-size: 18px;
+    transition: all .3s ease;
+}
+
+main article button a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+main article button:hover{
+    background-color: #0289ff;
+    box-shadow: 0 0 25px #0289ff;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 760px){
+    header{
+        height: auto;
+        min-height: 50px;
+        padding: 10px 15px;
+        flex-wrap: wrap;
+    }
+
+    nav{
+        position: static;
+        width: 100%;
+        margin-top: 5px;
+        transform: none;
+    }
+
+    nav ul{
+        gap: 18px;
+    }
+}

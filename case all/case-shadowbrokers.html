@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shadow Brokers</title>
+    <link rel="stylesheet" href="case-shadowbrokers.css">
+</head>
+<body>
+    <header>
+        <div class="title"><h2>CASE <span>FILES</span></h2></div>
+        <nav class="investigation-file">
+            <a href="#overview">Overview</a><a href="#leaks">The leaks</a><a href="#fallout">Fallout</a><a href="#timeline">Timeline</a><a href="#suspects">Suspects</a><a href="#status">Status</a><a href="#sources">Sources</a>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <p class="case-number">CASE #008</p><p class="type">Unsolved</p><p class="date">2016–2017 • United States &amp; worldwide</p>
+            <h1>THE SHADOW <span>BROKERS</span></h1>
+            <p class="main-text">An unknown group leaked secret hacking tools linked to the U.S. National Security Agency. Within weeks, those tools were powering some of the most damaging cyberattacks in history.</p>
+        </article>
+        <div class="numbers">
+            <div><span>200K+</span><p>Systems hit in 2 weeks</p></div><div><span>150</span><p>Countries hit by WannaCry</p></div><div><span>$10B+</span><p>NotPetya damage</p></div><div><span>0</span><p>People charged</p></div>
+        </div>
+        <div class="box"><div class="details">
+            <section class="case-section" id="overview">
+                <h2>1. Case overview</h2>
+                <p>On August 13, 2016, a Twitter account calling itself <b>"The Shadow Brokers"</b> announced that it had stolen cyber weapons from the <b>Equation Group</b>, the name security researchers gave to an elite hacking team widely believed to be part of the NSA's Tailored Access Operations unit. The group posted a sample of files and offered the rest in an online auction.</p>
+                <p>Security experts confirmed the files were real. Over the next eight months the group released more and more tools for free. The most dangerous, a Windows exploit called <b>EternalBlue</b>, was quickly picked up by other attackers and used in the WannaCry and NotPetya attacks of 2017. To this day, no one knows who the Shadow Brokers are.</p>
+                <div class="facts">
+                    <p><span>Case name</span><br>The Shadow Brokers leaks</p><p><span>Active</span><br>August 2016 – 2017</p><p><span>Source of the tools</span><br>Equation Group, linked to the NSA's Tailored Access Operations (TAO)</p><p><span>Best-known tool</span><br>EternalBlue (Windows SMBv1 exploit)</p><p><span>Name origin</span><br>Likely a character from the Mass Effect video games</p><p><span>Classification</span><br>Leak of classified cyber weapons • unsolved</p>
+                </div>
+            </section>
+            <section class="case-section" id="leaks">
+                <h2>2. The leaks</h2>
+                <div class="evidence">
+                    <div><h3>The auction</h3><p>August 2016: on Pastebin and GitHub the group posted "Equation Group – Cyber Weapons Auction," with free sample files and an encrypted archive for the highest bidder. No serious buyer appeared.</p></div>
+                    <div><h3>Proof they were real</h3><p>Researchers, including Kaspersky Lab, found the code matched unusual details of Equation Group malware it had studied in 2015.</p></div>
+                    <div><h3>Server list</h3><p>October 31, 2016: a list of servers said to have been hacked by the Equation Group, plus the names of more tools.</p></div>
+                    <div><h3>The password</h3><p>April 8, 2017: the group released the password to the encrypted archive from 2016, opening more NSA tools to anyone.</p></div>
+                    <div><h3>The big dump</h3><p>April 14, 2017: tools such as ETERNALBLUE, ETERNALROMANCE, ETERNALSYNERGY, DOUBLEPULSAR and FUZZBUNCH, built to break into Windows computers.</p></div>
+                    <div><h3>Bank networks</h3><p>The same release included files about hacking SWIFT banking service networks, along with Cisco and Windows targets.</p></div>
+                </div>
+                <aside class="accused"><h3>A patch just in time</h3><p>On March 14, 2017, a month before the big dump, Microsoft released update MS17-010, which fixed the Windows flaw used by EternalBlue. Reports said the NSA warned Microsoft after learning the tool might have been stolen. But millions of computers were never updated.</p></aside>
+            </section>
+            <section class="case-section" id="fallout">
+                <h2>3. The fallout</h2>
+                <div class="verdict">
+                    <div><h3>WannaCry</h3><p><span>May 12, 2017</span><br>Ransomware that spread using EternalBlue and DoublePulsar, infecting hundreds of thousands of computers in about 150 countries, including UK National Health Service hospitals. Researcher Marcus Hutchins slowed it the same day by registering a hidden "kill switch" domain. The U.S. and UK blamed North Korea in December 2017.</p></div>
+                    <div><h3>NotPetya</h3><p><span>June 27, 2017</span><br>Disguised as ransomware but built to destroy data, it spread from a hacked Ukrainian tax software update and also used EternalBlue. It hit companies worldwide, and the White House put the total damage at more than $10 billion. The U.S. and UK blamed the Russian military in February 2018.</p></div>
+                </div>
+                <p>Within two weeks of the April 2017 leak, more than 200,000 systems had been infected with tools from it. The case started a public debate about whether intelligence agencies should keep software flaws secret instead of reporting them so they can be fixed.</p>
+            </section>
+            <section class="case-section" id="timeline">
+                <h2>4. Timeline of events</h2>
+                <div class="timeline">
+                    <div><p class="timeline-date">June 2013</p><h3>Latest file dates</h3><p>The newest dates found in the stolen files are from June 2013. When the tools were actually taken is unknown.</p></div>
+                    <div><p class="timeline-date">2015</p><h3>Equation Group exposed</h3><p>Kaspersky Lab describes the Equation Group as one of the most advanced hacking groups it has seen.</p></div>
+                    <div><p class="timeline-date">August 13, 2016</p><h3>First appearance</h3><p>The Shadow Brokers announce the auction of Equation Group tools.</p></div>
+                    <div><p class="timeline-date">August 2016</p><h3>Contractor arrested</h3><p>The FBI arrests NSA contractor Harold T. Martin III, who had hoarded about 50 terabytes of classified data at home.</p></div>
+                    <div><p class="timeline-date">October 31, 2016</p><h3>Server list</h3><p>The group publishes a list of servers allegedly hacked by the Equation Group.</p></div>
+                    <div><p class="timeline-date">January 2017</p><h3>"Farewell"</h3><p>The group posts a message saying it is quitting, but later returns.</p></div>
+                    <div><p class="timeline-date">March 14, 2017</p><h3>Microsoft patch</h3><p>Microsoft fixes the flaw used by EternalBlue in update MS17-010.</p></div>
+                    <div><p class="timeline-date">April 8, 2017</p><h3>Password released</h3><p>The group publishes the password to the 2016 archive.</p></div>
+                    <div><p class="timeline-date">April 14, 2017</p><h3>EternalBlue leaked</h3><p>The group releases its most damaging set of Windows hacking tools.</p></div>
+                    <div><p class="timeline-date">May 12, 2017</p><h3>WannaCry</h3><p>Ransomware using EternalBlue spreads around the world.</p></div>
+                    <div><p class="timeline-date">June 27, 2017</p><h3>NotPetya</h3><p>A destructive attack using EternalBlue starts in Ukraine and spreads worldwide.</p></div>
+                    <div><p class="timeline-date">July 19, 2019</p><h3>Martin sentenced</h3><p>Harold Martin gets nine years for keeping classified information, but is never linked to the Shadow Brokers.</p></div>
+                </div>
+            </section>
+            <section class="case-section" id="suspects">
+                <h2>5. Who are the Shadow Brokers?</h2>
+                <div class="evidence">
+                    <div><h3>An NSA insider?</h3><p>Researchers such as James Bamford and Matt Suiche suggested an insider, possibly in TAO, copied the tools. Reports in 2017 said the FBI focused on former insiders.</p></div>
+                    <div><h3>Harold T. Martin III</h3><p>A Booz Allen Hamilton contractor who worked with TAO from 2012 to 2015. He was the early lead suspect, but it was never shown he gave anything to the Shadow Brokers.</p></div>
+                    <div><h3>Russia?</h3><p>On August 16, 2016, Edward Snowden wrote that circumstantial evidence pointed to Russia. Other experts said there was no proof. No government has officially named the group.</p></div>
+                </div>
+                <aside class="accused"><h3>Scope note</h3><p>Every theory on this page is speculation. Harold Martin was convicted only of keeping classified files. No one has been publicly charged with being part of the Shadow Brokers.</p></aside>
+            </section>
+            <section class="case-section" id="status">
+                <h2>6. Investigation &amp; verdict</h2>
+                <div class="verdict">
+                    <div><h3>Identity</h3><p><span>Unknown</span><br>The people behind the Shadow Brokers have never been publicly identified.</p></div>
+                    <div><h3>Charges</h3><p><span>None</span><br>No one has been charged for the leaks. Others were charged for WannaCry and NotPetya, which reused the tools.</p></div>
+                </div>
+                <p><b>Final status: Unsolved.</b> In 2021 the NSA said it had no information to share on the investigation.</p>
+            </section>
+            <section class="case-section"><h2>7. Why it matters</h2><p>The Shadow Brokers showed that even the world's most secret cyber weapons can be stolen, and that once they leak, anyone can use them. Tools built by one government ended up in attacks on hospitals, shipping companies and ordinary users around the world, which is why keeping software updated matters so much.</p></section>
+            <section class="case-section" id="sources">
+                <h2>8. Sources &amp; references</h2>
+                <div class="sources">
+                    <p><span>Wikipedia</span><br>The Shadow Brokers</p>
+                    <p><span>Wikipedia</span><br>EternalBlue</p>
+                    <p><span>Wikipedia</span><br>WannaCry ransomware attack</p>
+                    <p><span>Wikipedia</span><br>2017 Ukraine ransomware attacks (NotPetya)</p>
+                    <p><span>CyberScoop</span><br>Shadow Brokers investigation is focusing on former NSA insider — 2017</p>
+                    <p><span>NPR</span><br>Interview with former NSA general counsel on the Shadow Brokers — 2017</p>
+                    <p><span>iTWire</span><br>NSA says no information on probe into identity of Shadow Brokers — 2021</p>
+                </div>
+            </section>
+        </div></div>
+    </main>
+    <a class="back" href="/archive.html">← Back to archive</a>
+</body>
+</html>
