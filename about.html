@@ -3,152 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071220">
     <title>About | Case Files</title>
-    <link rel="stylesheet" href="about.css?v=2">
+    <link rel="stylesheet" href="about.css?v=3">
 </head>
 <body>
     <header>
-        <div class="title">
-            <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round">
+        <a class="title" href="index.html" aria-label="Case Files home">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
                 <path d="M12 10v6" />
                 <path d="m9 13 3-3 3 3" />
             </svg>
-            <h2>CASE <span>FILES</span></h2>
-        </div>
-        <nav>
+            <span>CASE <strong>FILES</strong></span>
+        </a>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html">home</a></li>
-                <li><a href="archive.html">archive</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="archive.html">Archive</a></li>
                 <li><a href="favorites.html">Favorites</a></li>
-                <li><a href="about.html" aria-current="page">about</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
             </ul>
         </nav>
     </header>
-    <main>
-        <article>
-            <div>
-                <h1>case <span>files</span></h1>
-                <p id="real">REAL CASES. REAL EVIDENCE. <span>REAL STORIES</span></p>
-            </div>
-            
-            <div>
-                <p>CASE FILES is an independent digital archive dedicated to documenting and exploring real-world cases, historical mysteries, and significant events.</p><br>
-                <p>Our mission is to bring facts, evidence, and documented information together in one place, allowing visitors to explore the details behind each case and understand how events unfolded.</p>
-            </div>
-            <div id="Explore">
-                <h3><span>|</span> Every Case Has a Story. Every <span>Detail Matters.</span></h3>
-                <p><span>________________</span>Explore. Investigate. Discover.<span>________________</span></p>
-            </div>
-        </article>
-    </main>
-    <p id="OUR-PRINCIPLES">___________________ OUR PRINCIPLES ___________________</p>
-    <div class="carde">
-        <div>
-            <svg class="icon"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
-  <path d="m9 12 2 2 4-4" />
-</svg>
 
-           <section>
-            
-            <h3>Authenticity</h3>
-            <p>Focus on real events and documented cases.</p>
-        </section> 
-        </div>
-        <div>
-            <svg class="icon"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M11.1 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.589 3.588A2.4 2.4 0 0 1 20 8v3.25" />
-  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
-  <path d="m21 22-2.88-2.88" />
-  <circle cx="16" cy="17" r="3" />
-</svg>
-            <section>
-            <h3>Evidence</h3>
-            <p>Prioritize reliable sources and verified information.</p>
-            </section>
-        </div>
-        
-        <div>
-            <svg class="icon"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
-  <circle cx="12" cy="12" r="3" />
-</svg>
-        <section>
-            <h3>Transparency</h3>
-            <p>Distinguish established facts from allegations and unanswered questions.</p>
+    <main class="about-page">
+        <section class="about-hero" aria-labelledby="about-title">
+            <div class="hero-copy">
+                <p class="eyebrow">The archive</p>
+                <h1 id="about-title">Case <span>Files</span></h1>
+                <p class="hero-kicker">Real cases. Real evidence. <span>Real stories.</span></p>
+                <div class="intro-copy">
+                    <p>CASE FILES is an independent digital archive dedicated to documenting and exploring real-world cases, historical mysteries, and significant events.</p>
+                    <p>Our mission is to bring facts, evidence, and documented information together in one place, allowing visitors to explore the details behind each case and understand how events unfolded.</p>
+                </div>
+                <a class="primary-link" href="archive.html">Explore the archive <span aria-hidden="true">→</span></a>
+            </div>
+
+            <aside class="hero-card">
+                <p class="card-label">The Case Files approach</p>
+                <h2>Every case has a story. Every <span>detail matters.</span></h2>
+                <p class="card-footer">Explore <i></i> Investigate <i></i> Discover</p>
+            </aside>
         </section>
-            
-            
-        </div>
-        <div>
-            <svg class="icon"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 18V5" />
-  <path d="M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4" />
-  <path d="M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294" />
-  <path d="M17.996 5.125a4 4 0 012.526 5.77" />
-  <path d="M18 18a4 4 0 002-7.465" />
-  <path d="M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517" />
-  <path d="M6 18a4 4 0 01-2-7.465" />
-  <path d="M6.004 5.125a4 4 0 00-2.526 5.77" />
-</svg>
-            <section>
-            <h3>Exploration</h3>
-            <p>Encourage curiosity, critical thinking, and deeper understanding.</p>
-            </section>
-        </div>
-        
-    </div>
-    <p id="OUR-MISSION">___________________ OUR MISSION ___________________</p>
-    <p id="tel">Through carefully organized case files, historical records, timelines, and investigative insights, we aim to make complex stories accessible, informative, and engaging.</p>
+
+        <section class="principles-section" aria-labelledby="principles-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">How we work</p>
+                    <h2 id="principles-title">Our <span>principles</span></h2>
+                </div>
+                <p>Authenticity, evidence, transparency, and exploration guide every case file.</p>
+            </div>
+
+            <div class="principle-grid">
+                <article class="principle-card">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
+                        <path d="m9 12 2 2 4-4" />
+                    </svg>
+                    <h3>Authenticity</h3>
+                    <p>Focus on real events and documented cases.</p>
+                </article>
+
+                <article class="principle-card">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                        <path d="M14 2v6h6M8 13h8M8 17h5" />
+                    </svg>
+                    <h3>Evidence</h3>
+                    <p>Prioritize reliable sources and verified information.</p>
+                </article>
+
+                <article class="principle-card">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
+                        <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <h3>Transparency</h3>
+                    <p>Distinguish established facts from allegations and unanswered questions.</p>
+                </article>
+
+                <article class="principle-card">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3 6.3-2.1Z" />
+                    </svg>
+                    <h3>Exploration</h3>
+                    <p>Encourage curiosity, critical thinking, and deeper understanding.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="mission-section" aria-labelledby="mission-title">
+            <div>
+                <p class="eyebrow">Why this archive exists</p>
+                <h2 id="mission-title">Our <span>mission</span></h2>
+            </div>
+            <p>Through carefully organized case files, historical records, timelines, and investigative insights, we aim to make complex stories accessible, informative, and engaging.</p>
+        </section>
+    </main>
 </body>
 </html>
